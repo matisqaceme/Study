@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Azore’s Boutique | Expert Afro Hair Care in Leicester</title>
+<meta name="description" content="Azore’s Boutique: expert Afro hair care in Leicester since 2008. Braids, cornrows, twists, weaves, silk press, colour and treatments at 40 Woodville Road, LE3 6DW.">
+<meta name="theme-color" content="#1e1a17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://files.websitebuilder.prositehosting.co.uk">
+<link rel="preload" as="image" href="https://files.websitebuilder.prositehosting.co.uk/21/53/2153c9ca-171a-4741-aea0-a20e2265d248.jpg" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Rubik:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1e1a17;
+  --ink-2:#2a2420;
+  --paper:#f5efe7;
+  --paper-2:#ede4d8;
+  --copper:#b4773f;
+  --copper-ink:#8a5427;
+  --copper-light:#d9a46e;
+  --muted:#5f554c;
+  --line:rgba(30,26,23,.16);
+  --line-light:rgba(245,239,231,.16);
+  --serif:"Playfair Display", Georgia, "Times New Roman", serif;
+  --sans:"Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --pad:clamp(20px, 5vw, 72px);
+  --max:1240px;
+  --bar:60px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-weight:400;font-size:16px;line-height:1.6;
+  padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom));
+  text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--copper);outline-offset:3px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* The parting: fine copper sectioning lines, like the partings in a box-braid set */
+.parting-grid{
+  background-image:
+    linear-gradient(to right, rgba(180,119,63,.34) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(180,119,63,.34) 1px, transparent 1px);
+  background-size:26px 26px;
+}
+
+/* Header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+.mark{font-family:var(--serif);font-size:22px;font-weight:500;letter-spacing:.01em;text-decoration:none;line-height:1}
+.mark span{color:var(--copper-ink);font-style:italic}
+.nav{display:flex;gap:clamp(14px,2.4vw,34px);font-size:14px;letter-spacing:.02em}
+.nav a{text-decoration:none;color:var(--muted);padding:6px 0;border-bottom:1px solid transparent}
+.nav a:hover{color:var(--ink);border-color:var(--copper)}
+
+/* Hero */
+.hero{display:grid;gap:28px;padding-top:clamp(8px,3vw,40px);padding-bottom:clamp(48px,7vw,96px)}
+.eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-ink);font-weight:500;margin:0 0 18px;display:flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--copper)}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,84px);line-height:1.02;letter-spacing:-.015em;margin:0}
+h1 em{font-style:italic;color:var(--copper-ink)}
+.lede{font-size:clamp(16px,1.35vw,19px);line-height:1.6;color:var(--muted);max-width:30em;margin:22px 0 0;font-weight:300}
+.cta{
+  display:inline-flex;align-items:center;gap:14px;margin-top:28px;
+  background:var(--ink);color:var(--paper);text-decoration:none;
+  padding:14px 26px 14px 18px;border-radius:999px;transition:background .2s ease;
+}
+.cta:hover{background:var(--copper-ink)}
+.cta svg{flex:none}
+.cta b{display:block;font-weight:500;font-size:16px;line-height:1.2}
+.cta small{display:block;font-size:13px;opacity:.75;letter-spacing:.02em;line-height:1.3}
+.hero-photo{position:relative;margin:0}
+.hero-photo::before{content:"";position:absolute;top:-26px;right:calc(-1 * var(--pad));bottom:26px;left:26px;z-index:0;
+  background-image:linear-gradient(to right, rgba(180,119,63,.34) 1px, transparent 1px),linear-gradient(to bottom, rgba(180,119,63,.34) 1px, transparent 1px);
+  background-size:26px 26px}
+.hero-photo img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+.tag{
+  position:absolute;z-index:2;left:14px;bottom:14px;
+  background:var(--paper);color:var(--ink);font-size:12.5px;letter-spacing:.06em;
+  padding:7px 12px;line-height:1;
+}
+@media (min-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);align-items:center;gap:clamp(40px,5vw,80px);padding-top:clamp(24px,3vw,40px)}
+  .hero-photo::before{right:-26px}
+  .hero-photo img{aspect-ratio:3/4;max-height:calc(100vh - 170px);min-height:560px}
+}
+
+/* Section heads */
+section{scroll-margin-top:20px}
+.head{display:flex;align-items:baseline;gap:16px;margin:0 0 clamp(28px,4vw,52px)}
+.num{font-family:var(--serif);font-style:italic;color:var(--copper-ink);font-size:18px;flex:none}
+.head::after{content:"";flex:1;height:1px;background:var(--line);align-self:center;margin-left:4px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,58px);line-height:1.06;letter-spacing:-.01em;margin:0}
+h3{font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.2;margin:0}
+
+/* Known for */
+.known{padding-bottom:clamp(64px,9vw,120px)}
+.known-intro{display:grid;gap:22px}
+.known-intro p{margin:0;color:var(--muted);font-size:17px;font-weight:300;max-width:34em}
+.styles{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:clamp(22px,3vw,34px) 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--serif);font-size:clamp(22px,2.6vw,34px);line-height:1.3}
+.styles li{display:flex;align-items:center}
+.styles li:not(:last-child)::after{content:"";width:7px;height:7px;transform:rotate(45deg);border:1px solid var(--copper);margin:0 clamp(12px,1.6vw,22px)}
+.styles li:nth-child(even){font-style:italic;color:var(--copper-ink)}
+.pillars{display:grid;gap:34px;margin-top:clamp(40px,5vw,64px)}
+.pillar{padding-top:20px;border-top:1px solid var(--ink)}
+.pillar p{margin:10px 0 0;color:var(--muted);font-weight:300}
+.since p{margin:14px 0 0;color:var(--muted);font-weight:300}
+.since b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(64px,7vw,96px);line-height:.9;letter-spacing:-.02em}
+.since b i{color:var(--copper-ink)}
+.quotes{display:grid;gap:30px;margin-top:clamp(48px,6vw,80px)}
+.quotes figure{margin:0;padding-left:20px;border-left:1px solid var(--copper)}
+.quotes blockquote{margin:0;font-family:var(--serif);font-style:italic;font-variant-numeric:lining-nums;font-size:clamp(19px,1.7vw,23px);line-height:1.45}
+.quotes figcaption{margin-top:14px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+@media (min-width:900px){
+  .known-intro{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:end;gap:64px}
+  .pillars{grid-template-columns:.8fr 1fr 1fr;gap:48px}
+  .quotes{grid-template-columns:repeat(3,1fr);gap:48px}
+}
+
+/* Prices */
+.prices{background:var(--ink);color:var(--paper);padding-block:clamp(64px,9vw,120px);position:relative;overflow:hidden}
+.prices .num{color:var(--copper-light)}
+.prices .head::after{background:var(--line-light)}
+.prices-top{display:grid;gap:18px;margin-bottom:clamp(36px,5vw,60px)}
+.prices-top p{margin:0;color:rgba(245,239,231,.72);font-weight:300;max-width:34em}
+.prices .parting-grid{position:absolute;top:0;right:0;width:min(42vw,420px);height:260px;opacity:.5;
+  -webkit-mask-image:linear-gradient(to bottom left,#000 0%,transparent 70%);mask-image:linear-gradient(to bottom left,#000 0%,transparent 70%)}
+.menu{display:grid;gap:44px 72px}
+.col{display:grid;gap:44px;align-content:start}
+.group h3{color:var(--paper);display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--copper)}
+.group h3 small{font-family:var(--sans);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,239,231,.6);font-weight:400;text-align:right}
+.group ul{list-style:none;margin:0;padding:0}
+.group li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px solid var(--line-light);font-weight:300}
+.group li .n{flex:1}
+.group li .n i{font-style:normal;color:rgba(245,239,231,.6);font-size:14px}
+.group li .p{white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:400}
+.group li .p s{text-decoration:none;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--copper-light);margin-right:6px;font-weight:400}
+.group .sub{display:block;padding:14px 0 2px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--copper-light);border:0}
+.menu-note{margin:clamp(36px,4vw,52px) 0 0;padding-top:22px;border-top:1px solid var(--line-light);color:rgba(245,239,231,.72);font-weight:300;max-width:52em}
+.menu-note a{color:var(--paper);text-decoration-color:var(--copper);text-underline-offset:4px}
+@media (min-width:900px){.menu{grid-template-columns:repeat(2,minmax(0,1fr))}.prices-top{grid-template-columns:1fr 1fr;align-items:end;gap:64px}}
+
+/* Gallery */
+.work{padding-block:clamp(64px,9vw,120px)}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.photos li{position:relative;margin:0}
+.photos img{width:100%;height:100%;aspect-ratio:4/5;object-fit:cover}
+.photos .wide{grid-column:span 2}
+.photos .wide img{aspect-ratio:1/1}
+.photos .cap{position:absolute;left:10px;bottom:10px;background:var(--paper);font-size:12.5px;letter-spacing:.06em;padding:6px 10px;line-height:1}
+@media (max-width:899px){.photos .last-m{order:9}}
+@media (min-width:900px){
+  .photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .photos .wide{grid-column:span 2;grid-row:span 2}
+  .photos .wide img{aspect-ratio:auto}
+  .photos .wide.last-m{grid-column:auto;grid-row:auto}
+  .photos .wide.last-m img{aspect-ratio:4/5}
+  .photos .cap{left:14px;bottom:14px}
+}
+
+/* Visit */
+.visit{background:var(--paper-2);padding-block:clamp(64px,9vw,120px)}
+.visit-grid{display:grid;gap:48px}
+.hours{width:100%;border-collapse:collapse;font-size:17px}
+.hours th,.hours td{padding:14px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:300}
+.hours th{font-weight:400}
+.hours td{text-align:right;font-variant-numeric:tabular-nums}
+.hours tr.today th,.hours tr.today td{color:var(--copper-ink);font-weight:500}
+.hours tr.today th::after{content:"Today";margin-left:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:2px 6px;vertical-align:2px}
+.hours .closed td{color:var(--muted)}
+.addr{font-variant-numeric:lining-nums;font-family:var(--serif);font-size:clamp(28px,3vw,40px);line-height:1.15;font-style:normal;margin:0}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:26px;border:1px solid var(--ink);padding:13px 22px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.visit figure{margin:36px 0 0;padding-left:20px;border-left:1px solid var(--copper)}
+.visit blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.45}
+.visit figcaption{margin-top:10px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.label{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--copper-ink);font-weight:500;margin:0 0 16px}
+@media (min-width:900px){.visit-grid{grid-template-columns:1fr 1fr;gap:96px}}
+
+/* Contact */
+.contact{padding-block:clamp(64px,9vw,120px)}
+.contact-grid{display:grid;gap:40px}
+.lines{display:grid;gap:0}
+.line{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none;flex-wrap:wrap}
+.line:first-child{border-top:1px solid var(--line)}
+.line span{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.line b{font-variant-numeric:lining-nums;font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.6vw,34px);line-height:1.15;word-break:break-word}
+a.line:hover b{color:var(--copper-ink)}
+.book{background:var(--ink);color:var(--paper);padding:clamp(28px,3.4vw,44px);position:relative;overflow:hidden}
+.book .parting-grid{position:absolute;inset:auto -1px -1px auto;width:180px;height:180px;opacity:.55;
+  -webkit-mask-image:linear-gradient(to top left,#000,transparent 75%);mask-image:linear-gradient(to top left,#000,transparent 75%)}
+.book p{position:relative;margin:0 0 22px;color:rgba(245,239,231,.75);font-weight:300;max-width:26em}
+.book .btn{position:relative;border-color:var(--copper-light);color:var(--paper);margin-top:0}
+.book .btn:hover{background:var(--copper-light);color:var(--ink)}
+.social{position:relative;display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:22px 0 0;list-style:none;border-top:1px solid var(--line-light);font-size:15px}
+.social a{text-decoration:none;border-bottom:1px solid var(--copper);padding-bottom:2px}
+.social a:hover{color:var(--copper-light)}
+@media (min-width:900px){.contact-grid{grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}}
+
+/* Footer */
+footer{border-top:1px solid var(--line);padding:30px 0 34px;font-size:13.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;align-items:baseline}
+footer .mark{font-size:18px;color:var(--ink)}
+
+/* Fixed call bar */
+.callbar{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:var(--ink);color:var(--paper);text-decoration:none;
+  min-height:calc(var(--bar) + env(safe-area-inset-bottom));
+  padding:0 var(--pad) env(safe-area-inset-bottom);
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  border-top:1px solid var(--copper);font-size:15px;font-weight:500;letter-spacing:.01em;
+}
+.callbar i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:var(--copper);color:var(--ink);flex:none;transition:transform .2s}
+.callbar:hover i{transform:translateX(3px)}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="mark" href="#top" aria-label="Azore’s Boutique, back to top">Azore’s <span>Boutique</span></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#prices">Prices</a>
+    <a href="#work">Work</a>
+    <a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="eyebrow">Afro hair boutique</p>
+      <h1 id="hero-title">Expert <em>Afro hair care</em> in Leicester.</h1>
+      <p class="lede">Dedicated to embracing and nurturing afro hair with expert treatments and personalised care in a welcoming environment.</p>
+      <a class="cta" href="tel:+441162755311">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h3.2l1.6 4.2-2.1 1.4a11 11 0 0 0 7.7 7.7l1.4-2.1L21 15.8V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>
+        <span><b>Call to book</b><small>0116 275 5311</small></span>
+      </a>
+    </div>
+    <figure class="hero-photo">
+      <img src="https://files.websitebuilder.prositehosting.co.uk/21/53/2153c9ca-171a-4741-aea0-a20e2265d248.jpg" width="3000" height="4000" fetchpriority="high" decoding="async"
+        alt="Long, dark, wavy full weave with caramel highlights, photographed from behind in the salon">
+      <figcaption class="tag">Full weave</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap known" id="known" aria-labelledby="known-title">
+    <div class="head"><span class="num">01</span><span class="sr">Known for</span></div>
+    <div class="known-intro">
+      <h2 id="known-title">Whatever the style, we can help you create it.</h2>
+      <p>Our excellent hair stylists are creative, experienced, and always put your requirements first. We are happy to discuss and create new looks with you, and can give you tips and treatments to help maintain your new hair.</p>
+    </div>
+
+    <ul class="styles" aria-label="Styles and services">
+      <li>Braids</li><li>Cornrows</li><li>Twists</li><li>Dreadlocks</li><li>Weaves &amp; wigs</li><li>Silk press</li><li>Keratin</li><li>Colour</li><li>Relaxers</li><li>Cuts &amp; blow dries</li>
+    </ul>
+
+    <div class="pillars">
+      <div class="since">
+        <b>20<i>08</i></b>
+        <p>Founded in 2008 and led by a team of industry experts.</p>
+      </div>
+      <div class="pillar">
+        <h3>Empowerment through Style</h3>
+        <p>We believe that when your hair is handled with expert hands, your confidence shines.</p>
+      </div>
+      <div class="pillar">
+        <h3>Integrity in Care</h3>
+        <p>We prioritise the long-term health of your hair over quick fixes, using our decades of knowledge to recommend only what truly works.</p>
+      </div>
+    </div>
+
+    <div class="quotes">
+      <figure>
+        <blockquote>“Azores never disappoints. Great service, whether it’s a wash n blow dry, perm, braids, Michelle always delivers!!”</blockquote>
+        <figcaption>V Francis</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“Absolutely brilliant. Michelle was amazing and so was Stella … Recommend highly”</blockquote>
+        <figcaption>Haitham Idarus</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“10 stars!! Amazing service, made me feel at home … Thank you Michelle!!”</blockquote>
+        <figcaption>Abena Anim-Asante</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="prices" id="prices" aria-labelledby="prices-title">
+    <div class="parting-grid" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head"><span class="num">02</span></div>
+      <div class="prices-top">
+        <h2 id="prices-title">Prices</h2>
+        <p>Every price is a starting price. Colour services do not include the cut and finish.</p>
+      </div>
+
+      <div class="menu">
+        <div class="col">
+          <div class="group">
+            <h3>Braids</h3>
+            <ul>
+              <li><span class="n">Cornrows, front of head</span><span class="p"><s>from</s>£45</span></li>
+              <li><span class="n">Cornrows, full head <i>without extensions</i></span><span class="p"><s>from</s>£45</span></li>
+              <li><span class="n">Cornrows, full head <i>with extensions</i></span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Single plaits <i>without extensions</i></span><span class="p"><s>from</s>£85</span></li>
+              <li><span class="n">Boho braids</span><span class="p"><s>from</s>£140</span></li>
+              <li><span class="n">Twists <i>without extensions</i></span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Twists <i>with extensions</i></span><span class="p"><s>from</s>£125</span></li>
+              <li><span class="n">Interlock / twist dreads <i>wash not included</i></span><span class="p"><s>from</s>£80</span></li>
+              <li><span class="n">Dread extensions</span><span class="p"><s>from</s>£250</span></li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Cuts &amp; blow dry</h3>
+            <ul>
+              <li><span class="n">Cut / trim</span><span class="p"><s>from</s>£25</span></li>
+              <li><span class="n">Cut restyle</span><span class="p"><s>from</s>£40</span></li>
+              <li><span class="n">Cut, wash &amp; style</span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Kids’ cut</span><span class="p"><s>from</s>£25</span></li>
+              <li><span class="n">Wig cut</span><span class="p"><s>from</s>£35</span></li>
+              <li><span class="n">Ladies’ cut &amp; blow dry</span><span class="p"><s>from</s>£55</span></li>
+              <li><span class="n">Long hair blow dry</span><span class="p"><s>from</s>£45</span></li>
+              <li><span class="n">Short hair blow dry</span><span class="p"><s>from</s>£35</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="col">
+          <div class="group">
+            <h3>Weave &amp; extensions</h3>
+            <ul>
+              <li><span class="n">Per row</span><span class="p"><s>from</s>£25</span></li>
+              <li><span class="n">Weave on the cap / wig</span><span class="p"><s>from</s>£115</span></li>
+              <li><span class="n">Take out weave</span><span class="p"><s>from</s>£45</span></li>
+              <li><span class="n">Wig take out &amp; wash</span><span class="p"><s>from</s>£55</span></li>
+              <li><span class="n">Wig wash and style</span><span class="p"><s>from</s>£35</span></li>
+              <li><span class="n">Men’s weave <i>toupee not included</i></span><span class="p">By quote</span></li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Treatments</h3>
+            <ul>
+              <li><span class="n">Silk press</span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Olaplex stand-alone treatment</span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Oil treatment</span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Steam treatment</span><span class="p"><s>from</s>£65</span></li>
+              <li><span class="n">Texture release</span><span class="p"><s>from</s>£225</span></li>
+            </ul>
+          </div>
+          <div class="group">
+            <h3>Colour <small>Cut &amp; finish not included</small></h3>
+            <ul>
+              <li class="sub">Highlights / lowlights</li>
+              <li><span class="n">Half head meche colour</span><span class="p"><s>from</s>£90</span></li>
+              <li><span class="n">Full head meche colour</span><span class="p"><s>from</s>£115</span></li>
+              <li><span class="n">Full head colour</span><span class="p"><s>from</s>£95</span></li>
+              <li><span class="n">Grey coverage</span><span class="p"><s>from</s>£75</span></li>
+              <li><span class="n">Semi-permanents</span><span class="p"><s>from</s>£65</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <p class="menu-note">Box braids, crochet braids, pick &amp; drop, full head sewing, keratin, relaxers and texturising are also on the menu. <a href="tel:+441162755311">Call 0116 275 5311</a> for a price.</p>
+    </div>
+  </section>
+
+  <section class="wrap work" id="work" aria-labelledby="work-title">
+    <div class="head"><span class="num">03</span></div>
+    <h2 id="work-title" style="margin-bottom:clamp(28px,4vw,48px)">Handled with expert hands.</h2>
+    <ul class="photos">
+      <li class="wide">
+        <img src="https://files.websitebuilder.prositehosting.co.uk/b9/cb/b9cbe0de-ace5-45b4-a250-f6bf60a722e8.jpg" width="1883" height="2041" loading="lazy" decoding="async" style="object-position:50% 40%"
+          alt="Curved cornrows on a man’s head, seen from above">
+        <span class="cap">Cornrows</span>
+      </li>
+      <li class="wide last-m">
+        <img src="https://files.websitebuilder.prositehosting.co.uk/c9/14/c9145d7e-6249-44d5-b53f-e1f07dd607cb.jpeg" width="3860" height="3617" loading="lazy" decoding="async" style="object-position:55% 45%"
+          alt="Natural twist-out with a jewelled hair clip, side profile">
+        <span class="cap">Twist out</span>
+      </li>
+      <li>
+        <img src="https://files.websitebuilder.prositehosting.co.uk/79/08/79087f5d-14ea-4b8e-87cd-445556c501c4.jpeg" width="1080" height="1259" loading="lazy" decoding="async"
+          alt="Jumbo braids in dark blue and copper, swept to one side over a shaved undercut">
+        <span class="cap">Jumbo braids</span>
+      </li>
+      <li>
+        <img src="https://files.websitebuilder.prositehosting.co.uk/5c/3d/5c3de80a-27c0-401b-a2c6-6830614bbcb9.jpg" width="971" height="1359" loading="lazy" decoding="async"
+          alt="Shoulder-length curly crochet braids in honey brown, seen from behind in the salon">
+        <span class="cap">Crochet braids</span>
+      </li>
+      <li>
+        <img src="https://files.websitebuilder.prositehosting.co.uk/5e/5d/5e5da5e0-d7a9-4bb3-b9f9-4e15dad24187.jpg" width="1039" height="1480" loading="lazy" decoding="async" style="object-position:50% 20%"
+          alt="Sleek, straight, centre-parted bob after a keratin treatment">
+        <span class="cap">Keratin treatment</span>
+      </li>
+      <li>
+        <img src="https://files.websitebuilder.prositehosting.co.uk/67/07/6707e7cc-0e58-4fe1-b016-29af4fe7aa0d.jpg" width="720" height="1280" loading="lazy" decoding="async" style="object-position:50% 25%"
+          alt="Silk press finished with soft curls, client seated in the salon">
+        <span class="cap">Silk press</span>
+      </li>
+    </ul>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="head"><span class="num">04</span></div>
+      <div class="visit-grid">
+        <div>
+          <h2 id="visit-title" style="margin-bottom:24px">Opening hours</h2>
+          <table class="hours">
+            <caption class="sr">Opening hours</caption>
+            <tbody>
+              <tr class="closed" data-day="1"><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>9.30am – 5.30pm</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>9.30am – 5.30pm</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>9.30am – 5.30pm</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>9.30am – 7pm</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>9.30am – 4.30pm</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div>
+          <p class="label">Find us</p>
+          <address class="addr">40 Woodville Road<br>Leicester LE3 6DW</address>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Azore%27s%20Boutique%2C%2040%20Woodville%20Road%2C%20Leicester%20LE3%206DW" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            Open in Google Maps
+          </a>
+          <figure>
+            <blockquote>“The place was easy to find from the main road. Nice atmosphere.”</blockquote>
+            <figcaption>Narisa Francis</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+    <div class="head"><span class="num">05</span></div>
+    <div class="contact-grid">
+      <div>
+        <h2 id="contact-title" style="margin-bottom:32px">Make a booking</h2>
+        <div class="lines">
+          <a class="line" href="tel:+441162755311"><span>Phone</span><b>0116 275 5311</b></a>
+          <a class="line" href="tel:+447528759134"><span>Mobile</span><b>07528 759134</b></a>
+          <a class="line" href="mailto:azoreb@gmail.com"><span>Email</span><b>azoreb@gmail.com</b></a>
+        </div>
+      </div>
+      <div class="book">
+        <div class="parting-grid" aria-hidden="true"></div>
+        <p>Get in touch with us for inquiries, support, or feedback. We’re here to help and look forward to hearing from you!</p>
+        <a class="btn" href="mailto:azoreb@gmail.com">Email to book
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <ul class="social" aria-label="Social media">
+          <li><a href="https://www.instagram.com/azoreboutique/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/azoreab" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@azoresboutique" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://twitter.com/azore08" target="_blank" rel="noopener">X / Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="mark">Azore’s <span>Boutique</span></span>
+    <span>© Azore’s Boutique Ltd</span>
+    <span>Redesign preview</span>
+  </div>
+</footer>
+
+<a class="callbar" href="https://cal.com/noahkraama/website" target="_blank" rel="noopener">
+  Book a 10-minute call with Noah
+  <i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>
+</a>
+
+<script>
+(function(){
+  try{
+    var d=new Intl.DateTimeFormat('en-GB',{weekday:'long',timeZone:'Europe/London'}).format(new Date());
+    var map={Monday:1,Tuesday:2,Wednesday:3,Thursday:4,Friday:5,Saturday:6};
+    var row=document.querySelector('.hours tr[data-day="'+map[d]+'"]');
+    if(row) row.classList.add('today');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
